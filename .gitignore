@@ -21,3 +21,4 @@ application-local.properties
 target/
 *.iml
 *.iws
+.sonar/

@@ -9,7 +9,7 @@ services:
       MYSQL_USER: lims_user
       MYSQL_PASSWORD: lims_pass
     ports:
-      - "3307:3306"
+      - "127.0.0.1:3307:3306"   # solo el equipo local (hallazgo PR-16 del plan de pruebas)
     volumes:
       - lims-data:/var/lib/mysql
       - ./db-init:/docker-entrypoint-initdb.d
